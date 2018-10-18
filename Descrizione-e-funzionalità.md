@@ -14,17 +14,17 @@ Sempre se presenti gli opportuni dispositivi, sarà possibile gestire direttamen
 
 # Funzionalità
 
-## Comunicazioni 
+### Comunicazioni 
 
 * Avvisi interni all'unità abitativa
 * Avvisi da parte dell'amministratore (affittuario)
 * Avvisi inerenti a scadenze e pagamenti 
 
-## Gestione dei compiti
+### Gestione dei compiti
 * Mansioni ordinarie (spazzatura, pulizie, ecc.)
 * Condivisone e gestione delle spese
 
-## Domotica
+### Domotica
 * Monitoraggio di consumo
 * Stima dei costi
 * Gestione dispositivi intelligenti
