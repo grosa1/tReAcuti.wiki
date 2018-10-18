@@ -26,11 +26,11 @@ Sempre se presenti gli opportuni dispositivi, sarà possibile gestire direttamen
 ## Lista della spesa comune
 
 ## Calendario turni
-### * Pulizie
-### * Spazzatura
+* Pulizie
+* **Spazzatura**
 
 ## Domotica
-### * Statistiche di consumo e avvisi 
-### * Gestione
+* Statistiche di consumo e avvisi 
+* Gestione
 
  
