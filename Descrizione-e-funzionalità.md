@@ -23,7 +23,7 @@ Sempre se presenti gli opportuni dispositivi, sarà possibile gestire direttamen
 ### Avvisi interni all' unità abitativa
 ### Avvisi dall' affituario
 
-### Lista della spesa comune
+## Lista della spesa comune
 
 ## Calendario turni
 ### Pulizie
