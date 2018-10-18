@@ -1,6 +1,6 @@
 # Descrizione
 
-<NOMEAPP> è un servizio di supporto alla gestione di unità abitative condivise e condomini.
+"NOMEAPP" è un servizio di supporto alla gestione di unità abitative condivise e condomini.
 Il servizio è composto principalmente da due sistemi:
 * Un'app per gli inquilini dell'unità abitativa (gratuita con funzionalità specifiche a pagamento).
 * Un portale di amministrazione ed eventuale app per l'amministratore di condominio o proprietario dell'alloggio (a pagamento).
