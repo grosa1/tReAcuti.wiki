@@ -1,9 +1,5 @@
 # Descrizione
 
-Sistema di supporto alle dinamiche interne di gestione di un unità abitativa condivisa da più inquilini.
-
-###########################################################
-
 <NOMEAPP> è un servizio di supporto alla gestione di unità abitative condivise e condomini.
 Il servizio è composto principalmente da due sistemi:
 * Un'app per gli inquilini dell'unità abitativa (gratuita con funzionalità specifiche a pagamento).
@@ -23,14 +19,14 @@ Sempre se presenti gli opportuni dispositivi, sarà possibile gestire direttamen
 * Avvisi interni all' unità abitativa
 * Avvisi dall' affituario
 
-## Lista della spesa comune
-
-## Calendario turni
+## Gestione dei compiti
 * Pulizie
 * Spazzatura
+* Condivisone spese
 
 ## Domotica
-* Statistiche di consumo e avvisi 
-* Gestione
+* Monitoraggio di consumo
+* Stima dei costi
+* Gestione dispoitivi
 
  
