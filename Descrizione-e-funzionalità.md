@@ -16,7 +16,7 @@ Sempre se presenti gli opportuni dispositivi, sarà possibile gestire direttamen
 
 ## Comunicazioni 
 
-* Comunicazione tra e con gli inquilini
+* Avvisi interni all'unità abitativa
 * Avvisi da parte dell'amministratore (affittuario)
 * Avvisi inerenti a scadenze e pagamenti 
 
